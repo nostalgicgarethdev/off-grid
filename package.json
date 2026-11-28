@@ -1,0 +1,36 @@
+{
+  "name": "off-grid",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p . && vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.ts",
+    "example": "node examples/encode-order.mjs",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
+  },
+  "description": "Perps for when the internet goes quiet. Key an order in morse, pack it into a real 300-byte frame, rebuild it from Reed-Solomon shards, settle it on a paper slab.",
+  "license": "MIT",
+  "author": "nostalgicgarethdev",
+  "homepage": "https://off-grid.icu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nostalgicgarethdev/off-grid.git"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

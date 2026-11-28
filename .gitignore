@@ -1,0 +1,39 @@
+# dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# deploy tooling (links a local folder to a hosting project)
+.vercel/
+.netlify/
+
+# secrets and local config: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keypair
+*-keypair.json
+id.json
+wallet*.json
+*secret*
+*.secrets
+.npmrc
+
+# logs, editors, OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# scratch output from the browser check
+/shots/
+/tmp/

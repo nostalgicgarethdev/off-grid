@@ -1,0 +1,6 @@
+.env*
+node_modules
+scripts
+docs
+test
+examples

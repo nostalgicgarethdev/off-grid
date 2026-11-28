@@ -357,7 +357,7 @@ function Site() {
               <li>The map. Positions are drawn for show; nothing propagates anywhere.</li>
               <li>The air. Nothing is transmitted. The band, the waterfall, the other stations and the lost shards are all drawn in this page.</li>
               <li>The Bunkercoin network. It is an idea from a paper, not a live chain. The 300-byte size and the 1:3 coding ratio are borrowed from it.</li>
-              <li>The market on this page is paper. Slab 88 takes no wallet, no deposit and no mainnet order. The OFFGRID token lives on Solana; nobody can lose money on this desk.</li>
+              <li>The market on this page is paper. Slab 88 takes no wallet, no deposit and no mainnet order. The official token lives on Solana; nobody can lose money on this desk.</li>
             </ul>
           </div>
         </div>

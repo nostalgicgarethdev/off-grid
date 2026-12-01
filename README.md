@@ -295,3 +295,5 @@ The desk on this site is a paper simulation. It does not hold funds, place order
 ## License
 
 [MIT](LICENSE)
+
+**Token:** `Br9bEjENTnXu7tnneW2K3mGacLJ1VyVYBrhnMfxYpump` on Solana ([Solscan](https://solscan.io/token/Br9bEjENTnXu7tnneW2K3mGacLJ1VyVYBrhnMfxYpump)). The trading desk on the site is paper only and never touches a wallet. Not affiliated with pump.fun.

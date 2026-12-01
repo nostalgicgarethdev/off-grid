@@ -22,7 +22,6 @@ Every byte in that chain is real and runs in your browser. The air between the t
 
 **Live demo:** https://off-grid.icu
 
-**Token:** `GxoW5hhcMgQwX8vdTjcDPbod5iCsmYbfG26A6339pump` on Solana ([Solscan](https://solscan.io/token/GxoW5hhcMgQwX8vdTjcDPbod5iCsmYbfG26A6339pump)). The trading desk on the site is paper only and never touches a wallet. Not affiliated with pump.fun.
 
 <p align="center">
   <img src="docs/images/site-hero.png" alt="The Off-grid site: headline and a dotted radio mast" width="100%">

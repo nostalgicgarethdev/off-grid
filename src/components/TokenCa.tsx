@@ -21,6 +21,7 @@ async function copyText(value: string) {
 
 export function TokenCa({ variant }: { variant: 'strip' | 'hero' | 'panel' | 'footer' }) {
   const [copied, setCopied] = useState(false)
+  if (!CA) return null
   const copy = async () => {
     if (await copyText(CA)) {
       setCopied(true)
